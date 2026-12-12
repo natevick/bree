@@ -266,7 +266,7 @@ seeded.
 **Secrets in builds** ([ADR 0025](decisions/0025-build-secrets.md)). An
 organization's secrets carry grants: added at egress for named hosts, for
 build steps, agents or both; mounted in steps that list them; or used to pull
-images. Model credentials are secrets named after their provider. Agents get
+images. Model credentials are secrets named after their provider; an owner can also grant one to the task agents of named repositories, whatever their harness ([ADR 0030](decisions/0030-model-credentials-for-repositories.md)). Agents get
 granted credentials the way they get the model's: a rule in their egress
 policy, which `bree-egress` resolves only while the grant allows it. With each build's request,
 the core sends what its grants allow, and the builder holds that in memory for

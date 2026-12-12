@@ -1,6 +1,6 @@
 # 0025: Secrets for builds and agents
 
-**Status:** Accepted, 2026-11-29. Amends 0016's "no step receives a secret" and 0012's model credentials and credential checks. Settles 0023's open item on credentials for steps and 0021's on private images. Builds on 0012 (secrets in the core), 0022 (agents build environments) and 0023 (the executor).
+**Status:** Accepted, 2026-11-29. Amends 0016's "no step receives a secret" and 0012's model credentials and credential checks. Settles 0023's open item on credentials for steps and 0021's on private images. Builds on 0012 (secrets in the core), 0022 (agents build environments) and 0023 (the executor). Amended by 0030 (proposed): a model credential's grant can name repositories whose task agents may also use it.
 
 ## Context
 - **Builds need credentials.** Private package registries, private git dependencies, private images, license files, keys to decrypt seed data.
